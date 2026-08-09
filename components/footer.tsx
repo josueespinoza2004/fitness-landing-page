@@ -1,7 +1,15 @@
 "use client"
 
-import { Instagram, Facebook, Youtube, Twitter } from "lucide-react"
+import { Instagram, Facebook, Youtube } from "lucide-react"
 import { useI18n } from "@/lib/i18n"
+
+function TikTokIcon({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.88 2.89 2.89 0 0 1-2.88-2.88 2.89 2.89 0 0 1 2.88-2.88c.28 0 .56.04.82.1v-3.5a6.37 6.37 0 0 0-.82-.05A6.34 6.34 0 0 0 3.15 15.7 6.34 6.34 0 0 0 9.49 22a6.34 6.34 0 0 0 6.34-6.34V9.06a8.16 8.16 0 0 0 3.76.92V6.69z" />
+    </svg>
+  )
+}
 
 export function Footer() {
   const { t } = useI18n()
@@ -15,7 +23,7 @@ export function Footer() {
             </div>
             <p className="text-secondary-foreground/80 mb-6 leading-relaxed">{t("footer.description")}</p>
             <div className="flex gap-3">
-              {[Instagram, Facebook, Youtube, Twitter].map((Icon, i) => (
+              {[Instagram, Facebook, Youtube, TikTokIcon].map((Icon, i) => (
                 <a key={i} href="#" className="bg-secondary-foreground/10 hover:bg-primary hover:text-primary-foreground w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300">
                   <Icon className="w-5 h-5" />
                 </a>
