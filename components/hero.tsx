@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Play } from "lucide-react"
 import { useI18n } from "@/lib/i18n"
@@ -26,10 +27,12 @@ export function Hero() {
             {t("hero.description")}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 animate-in fade-in slide-in-from-bottom duration-700 delay-300">
-            <Button size="lg" className="text-lg px-8 py-6 group tracking-wider">
-              {t("hero.cta1")}
-              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </Button>
+            <Link href="/collection">
+              <Button size="lg" className="text-lg px-8 py-6 group tracking-wider">
+                {t("hero.cta1")}
+                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </Button>
+            </Link>
             <Button size="lg" variant="outline" className="text-lg px-8 py-6 bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20">
               <Play className="mr-2 w-5 h-5" />
               {t("hero.cta2")}

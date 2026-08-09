@@ -77,6 +77,13 @@ const dict: Record<Locale, Record<string, string>> = {
     "clothing.add": "Add",
     "clothing.viewAll": "View Full Collection",
 
+    // Collection Page
+    "collection.title": "Full Collection",
+    "collection.subtitle": "Every piece, forged in silence",
+    "collection.description": "Browse our complete catalog. For sizes, availability and orders, reach out via WhatsApp.",
+    "collection.cta": "Order via WhatsApp",
+    "collection.back": "Back to Home",
+
     // Testimonials
     "testimonials.label": "Testimonials",
     "testimonials.title": "What our clients say",
@@ -204,6 +211,13 @@ const dict: Record<Locale, Record<string, string>> = {
     "clothing.description": "Prendas diseñadas para el máximo rendimiento con la elegancia que define nuestra marca",
     "clothing.add": "Agregar",
     "clothing.viewAll": "Ver Toda la Colección",
+
+    // Collection Page
+    "collection.title": "Colección Completa",
+    "collection.subtitle": "Cada pieza, forjada en silencio",
+    "collection.description": "Explora nuestro catálogo completo. Para tallas, disponibilidad y pedidos, escríbenos por WhatsApp.",
+    "collection.cta": "Pedir por WhatsApp",
+    "collection.back": "Volver al Inicio",
 
     // Testimonials
     "testimonials.label": "Testimonios",

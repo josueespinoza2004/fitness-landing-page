@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { ShoppingCart } from "lucide-react"
 import { useI18n } from "@/lib/i18n"
+import Link from "next/link"
 
 const products = [
   { name: "NOIRVAEL Camiseta Signature", category: "Camisetas", price: "49.99", image: "/NOIRVAEL/NOIRVAEL5.png" },
@@ -48,9 +49,11 @@ export function Clothing() {
           ))}
         </div>
         <div className="text-center">
-          <Button size="lg" variant="outline" className="text-lg px-8 border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent tracking-wider">
-            {t("clothing.viewAll")}
-          </Button>
+          <Link href="/collection">
+            <Button size="lg" variant="outline" className="text-lg px-8 border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent tracking-wider">
+              {t("clothing.viewAll")}
+            </Button>
+          </Link>
         </div>
       </div>
     </section>
