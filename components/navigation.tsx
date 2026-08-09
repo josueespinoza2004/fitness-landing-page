@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Menu, X, Globe } from "lucide-react"
 import { useI18n } from "@/lib/i18n"
 
-export function Navigation() {
+export function Navigation({ forceBackground = false }: { forceBackground?: boolean }) {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const { t, locale, setLocale } = useI18n()
@@ -24,7 +24,7 @@ export function Navigation() {
     { href: "#contacto", label: t("nav.contact") },
   ]
 
-  const showBg = isScrolled || isMobileMenuOpen
+  const showBg = forceBackground || isScrolled || isMobileMenuOpen
   const linkColor = showBg ? "text-foreground hover:text-primary" : "text-white hover:text-primary"
   const logoColor = showBg ? "text-foreground" : "text-white"
 

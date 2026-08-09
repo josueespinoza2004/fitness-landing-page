@@ -46,7 +46,7 @@ export default function CollectionPage() {
 
   return (
     <main className="min-h-screen bg-background">
-      <Navigation />
+      <Navigation forceBackground />
 
       {/* Hero */}
       <section className="pt-32 pb-16">
