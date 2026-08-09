@@ -14,8 +14,8 @@ const team = [
     role: { en: "Founder & CEO", es: "Fundador & CEO" },
     image: "/NOIRVAEL/couch.jpg",
     bio: {
-      en: "Fitness coach and entrepreneur with 5+ years of experience. Founded NØIRVAEL to merge his passion for training with premium streetwear.",
-      es: "Coach fitness y emprendedor con más de 5 años de experiencia. Fundó NØIRVAEL para fusionar su pasión por el entrenamiento con ropa streetwear premium.",
+      en: "Entrepreneur and creative director with 5+ years in the fitness industry. Founded NØIRVAEL to create premium streetwear that bridges the gym and the street.",
+      es: "Emprendedor y director creativo con más de 5 años en la industria fitness. Fundó NØIRVAEL para crear ropa streetwear premium que conecta el gym con la calle.",
     },
   },
   // Add more team members below:

@@ -10,7 +10,7 @@ import "./globals.css"
 export const metadata: Metadata = {
   title: "NØIRVAEL - Forged in Silence",
   description:
-    "Ropa deportiva premium y entrenamiento personalizado. Tu marca de estilo de vida fitness.",
+    "Ropa deportiva premium diseñada para quienes viven con propósito. Estilo, rendimiento y elegancia.",
   generator: "v0.app",
   icons: {
     icon: "/NOIRVAEL/NOIRVAEL6.png",

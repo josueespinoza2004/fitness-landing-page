@@ -23,12 +23,12 @@ export function Footer() {
             </div>
           </div>
           <div>
-            <h3 className="font-bold text-lg mb-4">{t("footer.services")}</h3>
+            <h3 className="font-bold text-lg mb-4">{t("footer.shop")}</h3>
             <ul className="space-y-3">
-              <li><a href="#servicios" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.services.training")}</a></li>
-              <li><a href="#servicios" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.services.nutrition")}</a></li>
-              <li><a href="#ropa" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.services.clothing")}</a></li>
-              <li><a href="#servicios" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.services.online")}</a></li>
+              <li><a href="#ropa" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.shop.collection")}</a></li>
+              <li><a href="#ropa" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.shop.new")}</a></li>
+              <li><a href="#ropa" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.shop.bestsellers")}</a></li>
+              <li><a href="#ropa" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.shop.accessories")}</a></li>
             </ul>
           </div>
           <div>

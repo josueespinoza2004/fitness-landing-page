@@ -21,7 +21,6 @@ export function Navigation() {
     { href: "#ropa", label: t("nav.clothing") },
     { href: "#sobre-mi", label: t("nav.about") },
     { href: "#testimonios", label: t("nav.testimonials") },
-    { href: "#servicios", label: t("nav.services") },
     { href: "#contacto", label: t("nav.contact") },
   ]
 
