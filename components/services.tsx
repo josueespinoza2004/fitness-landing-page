@@ -1,11 +1,11 @@
 "use client"
 
 import { Card, CardContent } from "@/components/ui/card"
-import { Dumbbell, Apple, Package, Video, MapPin, Truck } from "lucide-react"
+import { Dumbbell, Apple, Sparkles, Video, MapPin, Truck } from "lucide-react"
 import { useI18n } from "@/lib/i18n"
 import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 
-const icons = [Dumbbell, Apple, Package, Video, MapPin, Truck]
+const icons = [Dumbbell, Apple, Sparkles, Video, MapPin, Truck]
 
 export function Services() {
   const { t } = useI18n()

@@ -4,7 +4,6 @@ import { About } from "@/components/about"
 import { Clothing } from "@/components/clothing"
 import { VideoShowcase } from "@/components/video-showcase"
 import { Testimonials } from "@/components/testimonials"
-import { Supplements } from "@/components/supplements"
 import { Contact } from "@/components/contact"
 import { FitnessTest } from "@/components/fitness-test"
 import { Footer } from "@/components/footer"
@@ -17,7 +16,6 @@ export default function Home() {
       <Hero />
       <Clothing />
       <VideoShowcase />
-      <Supplements />
       <About />
       <Services />
       <FitnessTest />

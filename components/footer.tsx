@@ -28,7 +28,6 @@ export function Footer() {
               <li><a href="#servicios" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.services.training")}</a></li>
               <li><a href="#servicios" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.services.nutrition")}</a></li>
               <li><a href="#ropa" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.services.clothing")}</a></li>
-              <li><a href="#suplementos" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.services.supplements")}</a></li>
               <li><a href="#servicios" className="text-secondary-foreground/80 hover:text-primary transition-colors">{t("footer.services.online")}</a></li>
             </ul>
           </div>
