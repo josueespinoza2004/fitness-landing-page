@@ -10,8 +10,11 @@ import { useI18n } from "@/lib/i18n"
 export function Navigation({ forceBackground = false }: { forceBackground?: boolean }) {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const [mounted, setMounted] = useState(false)
   const { t, locale, setLocale } = useI18n()
   const { theme, setTheme } = useTheme()
+
+  useEffect(() => { setMounted(true) }, [])
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 50)
@@ -59,7 +62,7 @@ export function Navigation({ forceBackground = false }: { forceBackground?: bool
               className={`${linkColor} transition-colors`}
               aria-label="Toggle theme"
             >
-              {theme === "dark" ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+              {mounted && (theme === "dark" ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />)}
             </button>
             <Button size="lg" className="animate-pulse-glow tracking-wider">
               {t("nav.cta")}
@@ -92,8 +95,8 @@ export function Navigation({ forceBackground = false }: { forceBackground?: bool
               className="flex items-center gap-1.5 text-foreground hover:text-primary transition-colors text-lg font-medium uppercase tracking-wider py-2"
               aria-label="Toggle theme"
             >
-              {theme === "dark" ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
-              {theme === "dark" ? "Light" : "Dark"}
+              {mounted && (theme === "dark" ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />)}
+              {mounted && (theme === "dark" ? "Light" : "Dark")}
             </button>
             <Button size="lg" className="w-full tracking-wider text-lg mt-4">{t("nav.cta")}</Button>
           </div>

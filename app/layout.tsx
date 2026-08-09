@@ -17,6 +17,25 @@ export const metadata: Metadata = {
     icon: "/NOIRVAEL/NOIRVAEL6.png",
     apple: "/NOIRVAEL/NOIRVAEL6.png",
   },
+  openGraph: {
+    title: "NØIRVAEL - Forged in Silence",
+    description: "Premium lifestyle brand built for those who choose discipline over comfort. Different roots. One legacy.",
+    siteName: "NØIRVAEL",
+    images: [
+      {
+        url: "/NOIRVAEL/NOIRVAEL6.png",
+        width: 1200,
+        height: 630,
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "NØIRVAEL - Forged in Silence",
+    description: "Premium lifestyle brand built for those who choose discipline over comfort. Different roots. One legacy.",
+    images: ["/NOIRVAEL/NOIRVAEL6.png"],
+  },
 }
 
 export default function RootLayout({
