@@ -8,25 +8,16 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 
 const images = [
-  // From public/NOIRVAEL
+  // From clothing section (home)
   "/NOIRVAEL/NOIRVAEL5.png",
   "/NOIRVAEL/NOIRVAEL7.png",
   "/NOIRVAEL/NOIRVAEL8.png",
   "/NOIRVAEL/NOIRVAEL9.png",
   "/NOIRVAEL/NOIRVAEL10.png",
   "/NOIRVAEL/NOIRVAEL11.png",
-  "/NOIRVAEL/NOIRVAEL12.png",
   "/NOIRVAEL/NOIRVAEL13.jpeg",
   "/NOIRVAEL/NOIRVAEL17.jpeg",
-  "/NOIRVAEL/NOIRVAEL18.jpeg",
-  "/NOIRVAEL/NOIRVAEL19.jpeg",
-  "/NOIRVAEL/NOIRVAEL20.jpeg",
-  "/NOIRVAEL/NOIRVAEL21.jpeg",
-  "/NOIRVAEL/NOIRVAEL22.jpeg",
-  "/NOIRVAEL/NOIRVAEL23.jpeg",
-  "/NOIRVAEL/NOIRVAEL24.jpeg",
-  "/NOIRVAEL/NOIRVAEL25.jpeg",
-  // From public/recursos
+  // New collection (recursos)
   "/recursos/noirvael-col-01.jpg",
   "/recursos/noirvael-col-02.jpg",
   "/recursos/noirvael-col-03.jpg",
