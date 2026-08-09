@@ -2,14 +2,16 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
+import { useTheme } from "next-themes"
 import { Button } from "@/components/ui/button"
-import { Menu, X, Globe } from "lucide-react"
+import { Menu, X, Globe, Sun, Moon } from "lucide-react"
 import { useI18n } from "@/lib/i18n"
 
 export function Navigation({ forceBackground = false }: { forceBackground?: boolean }) {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const { t, locale, setLocale } = useI18n()
+  const { theme, setTheme } = useTheme()
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 50)
@@ -52,6 +54,13 @@ export function Navigation({ forceBackground = false }: { forceBackground?: bool
               <Globe className="w-4 h-4" />
               {locale === "en" ? "ES" : "EN"}
             </button>
+            <button
+              onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+              className={`${linkColor} transition-colors`}
+              aria-label="Toggle theme"
+            >
+              {theme === "dark" ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
             <Button size="lg" className="animate-pulse-glow tracking-wider">
               {t("nav.cta")}
             </Button>
@@ -77,6 +86,14 @@ export function Navigation({ forceBackground = false }: { forceBackground?: bool
             >
               <Globe className="w-5 h-5" />
               {locale === "en" ? "Español" : "English"}
+            </button>
+            <button
+              onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+              className="flex items-center gap-1.5 text-foreground hover:text-primary transition-colors text-lg font-medium uppercase tracking-wider py-2"
+              aria-label="Toggle theme"
+            >
+              {theme === "dark" ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+              {theme === "dark" ? "Light" : "Dark"}
             </button>
             <Button size="lg" className="w-full tracking-wider text-lg mt-4">{t("nav.cta")}</Button>
           </div>
